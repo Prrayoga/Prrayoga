@@ -1,4 +1,7 @@
 <div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,100:58a6ff&height=160&section=header&text=Muhamad%20Prayoga&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38" />
+</div>
+<div align="center">
 
 # Hi, I'm Muhamad Prayoga
 
