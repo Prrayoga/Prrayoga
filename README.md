@@ -2,14 +2,15 @@
 
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0e4429,100:238636&height=160&section=header&text=Hi%2C%20I%27m%20Muhamad%20Prayoga&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="Header" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Software+Engineer+Enthusiast;Information+Systems+Student;Web+%26+Mobile+Developer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3FB950&center=true&vCenter=true&width=500&lines=Software+Engineer+Enthusiast;Information+Systems+Student;Web+%26+Mobile+Developer" alt="Typing SVG" />
 
-[![GitHub](https://img.shields.io/badge/GitHub-Prrayoga-181717?style=for-the-badge&logo=github)](https://github.com/Prrayoga)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/muhamadprayoga)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=mhmdpryga2@gmail.com)
+  <br />
+
+  [![GitHub](https://img.shields.io/badge/GitHub-Prrayoga-181717?style=for-the-badge&logo=github)](https://github.com/Prrayoga)
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/muhamadprayoga)
+  [![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=mhmdpryga2@gmail.com)
 
 </div>
-
 ---
 
 ### About Me
