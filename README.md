@@ -5,8 +5,8 @@
 **Software Engineer Enthusiast**
 
 [![GitHub](https://img.shields.io/badge/GitHub-Prrayoga-181717?style=for-the-badge&logo=github)](https://github.com/Prrayoga)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](linkedin.com/in/muhamadprayoga)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muhamadprayoga227@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/muhamadprayoga)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mhmdpryga2@gmail.com)
 
 </div>
 
