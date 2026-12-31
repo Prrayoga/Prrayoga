@@ -1,6 +1,5 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0e4429,100:238636&height=130&section=header&text=Hi%2C%20I%27m%20Muhamad%20Prayoga&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=42" alt="Header" />
-  <br />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0e4429,100:238636&height=180&section=header&text=Hi%2C%20I%27m%20Muhamad%20Prayoga&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=52" alt="Header" />
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3FB950&center=true&vCenter=true&width=500&height=30&lines=Software+Engineer+Enthusiast;Information+Systems+Student;Web+%26+Mobile+Developer" alt="Typing SVG" />
   <br /><br />
 
@@ -46,5 +45,13 @@ I am an Information Systems student with a strong interest in Software Engineeri
 <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most Commit Language" />
 
 <img src="https://streak-stats.demolab.com?user=Prrayoga&hide_border=true&background=0D1117&ring=3FB950&fire=3FB950&currStreakLabel=3FB950&sideLabels=E6EDF3&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&stroke=238636" alt="GitHub Streak" />
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Prrayoga/Prrayoga/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Prrayoga/Prrayoga/output/github-contribution-grid-snake.svg" />
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Prrayoga/Prrayoga/output/github-contribution-grid-snake.svg" />
+</picture>
 
 </div>
