@@ -1,16 +1,14 @@
 <div align="center">
-
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0e4429,100:238636&height=160&section=header&text=Hi%2C%20I%27m%20Muhamad%20Prayoga&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="Header" />
-
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3FB950&center=true&vCenter=true&width=500&lines=Software+Engineer+Enthusiast;Information+Systems+Student;Web+%26+Mobile+Developer" alt="Typing SVG" />
-
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0e4429,100:238636&height=130&section=header&text=Hi%2C%20I%27m%20Muhamad%20Prayoga&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=42" alt="Header" />
   <br />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3FB950&center=true&vCenter=true&width=500&height=30&lines=Software+Engineer+Enthusiast;Information+Systems+Student;Web+%26+Mobile+Developer" alt="Typing SVG" />
+  <br /><br />
 
   [![GitHub](https://img.shields.io/badge/GitHub-Prrayoga-181717?style=for-the-badge&logo=github)](https://github.com/Prrayoga)
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/muhamadprayoga)
   [![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=mhmdpryga2@gmail.com)
-
 </div>
+
 ---
 
 ### About Me
@@ -42,11 +40,11 @@ I am an Information Systems student with a strong interest in Software Engineeri
 
 <div align="center">
 
-<img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile Details" />
+<img src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="Profile Details" />
 
-<img src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub Stats" />
-<img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most Commit Language" />
+<img src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub Stats" />
+<img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most Commit Language" />
 
-<img src="https://streak-stats.demolab.com?user=Prrayoga&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com?user=Prrayoga&hide_border=true&background=0D1117&ring=3FB950&fire=3FB950&currStreakLabel=3FB950&sideLabels=E6EDF3&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&stroke=238636" alt="GitHub Streak" />
 
 </div>
